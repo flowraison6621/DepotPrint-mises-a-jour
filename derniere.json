@@ -1,7 +1,7 @@
 {
- "version": "1.49.0",
- "notes": "Arrivages et réserve : nouvelle présentation, plus claire, avec un grand aperçu",
- "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.49.0.zip",
- "sha256": "f8c775d713d20a0d92ee9468a5cd8db7fc34c99e04d57be971d2ba1fde8de3e5",
- "taille": 489360
+ "version": "1.50.0",
+ "notes": "Internet : passe aussi par les réglages de Windows (réseau du magasin) + bouton « Tester la connexion » dans les Réglages",
+ "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.50.0.zip",
+ "sha256": "df97e44c88c1bd8eb38c56668c2a4f4130a975e2a8c081defdeeb010ed6a9fb6",
+ "taille": 492840
 }
