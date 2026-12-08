@@ -1,7 +1,7 @@
 {
- "version": "1.51.1",
- "notes": "Test de la mise à jour automatique : l'accueil te dit maintenant bonjour (ou bonsoir) !",
- "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.51.1.zip",
- "sha256": "a6cc01bc969fbc3168f2ae60c02e8bc43b94fbabb2bdd7ec807cbf83efc7517e",
- "taille": 495286
+ "version": "1.51.2",
+ "notes": "Test de la mise à jour obligatoire : sous « Que veux-tu faire ? », il est maintenant écrit « Clique sur une carte pour commencer. »",
+ "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.51.2.zip",
+ "sha256": "33b047d8e87e8650c88657fda8ec18d90347cb0d48825fa8c5fd4632f3088c01",
+ "taille": 495296
 }
