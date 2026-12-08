@@ -1,7 +1,7 @@
 {
- "version": "1.43.0",
- "notes": "Relevé : noms des listes entiers, bouton « Tout cocher / décocher partout », relevé beaucoup plus rapide",
- "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.43.0.zip",
- "sha256": "22d39d5bea6dd1cfe5e24889fde5735fa043287907e87078ebc78fde750f3731",
- "taille": 469523
+ "version": "1.44.0",
+ "notes": "Nouveau : Arrivages — affiches ARRIVAGE et ON A DE LA RÉSERVE ! (1 ou 2 par feuille A4)",
+ "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.44.0.zip",
+ "sha256": "ae21567b5911a1f798c409879c0c65b8aa77b716bb97a37b458036c5b691986a",
+ "taille": 482272
 }
