@@ -1,7 +1,7 @@
 {
- "version": "1.51.0",
- "notes": "Les mises à jour s'installent maintenant à l'ouverture du logiciel. Internet : passe aussi par les réglages de Windows, et bouton « Tester la connexion » dans les Réglages.",
- "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.51.0.zip",
- "sha256": "05b1203fe60232e5c76dcdb78af59afab6d40c04f867f7d8b543e7ec51e2a2dc",
- "taille": 495208
+ "version": "1.51.1",
+ "notes": "Test de la mise à jour automatique : l'accueil te dit maintenant bonjour (ou bonsoir) !",
+ "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.51.1.zip",
+ "sha256": "a6cc01bc969fbc3168f2ae60c02e8bc43b94fbabb2bdd7ec807cbf83efc7517e",
+ "taille": 495286
 }
