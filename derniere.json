@@ -1,7 +1,7 @@
 {
- "version": "1.44.0",
- "notes": "Nouveau : Arrivages — affiches ARRIVAGE et ON A DE LA RÉSERVE ! (1 ou 2 par feuille A4)",
- "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.44.0.zip",
- "sha256": "ae21567b5911a1f798c409879c0c65b8aa77b716bb97a37b458036c5b691986a",
- "taille": 482272
+ "version": "1.44.1",
+ "notes": "Arrivages : correction de l'erreur pendant la mise à jour des arrivages",
+ "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.44.1.zip",
+ "sha256": "98dc43de0a384e0b52dc161935a257105f69b2f2ab998bd1d3cd43a2b6893065",
+ "taille": 482342
 }
