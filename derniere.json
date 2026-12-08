@@ -1,7 +1,7 @@
 {
- "version": "1.52.0",
- "notes": "Nouveau logo partout : sur DepotPrint.exe, dans la barre des tâches et sur la fenêtre.",
- "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.52.0.zip",
- "sha256": "fb5b0b8870a35a877b2d4ba20b6e0b7c046b62dcdc516b64c7adf037d731fdc6",
- "taille": 732556
+ "version": "1.52.1",
+ "notes": "Arrivages et réserve : l'aperçu défile à la molette et montre tout de suite le produit qu'on vient d'ajouter. Nouveau logo sur DepotPrint.exe.",
+ "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.52.1.zip",
+ "sha256": "049171d80459d6e8e55624ebf11d069e284b274d66235e96b94ba49738678358",
+ "taille": 733048
 }
