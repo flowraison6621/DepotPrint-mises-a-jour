@@ -1,7 +1,7 @@
 {
- "version": "1.46.0",
- "notes": "Arrivages et réserve : produits du site, du catalogue ou créés à la main, une affiche par produit",
- "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.46.0.zip",
- "sha256": "f2fbf0183d4f45f2f62f25078cc81bd1c98600c30af3fef478fa345fd06cb081",
- "taille": 486179
+ "version": "1.47.0",
+ "notes": "Arrivages et réserve : écran plus simple et plus aéré, beaucoup plus rapide",
+ "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.47.0.zip",
+ "sha256": "b048b12103a92c0ea6230294f01790282bca73f8485f163a0e5ede014bda7d7d",
+ "taille": 486828
 }
