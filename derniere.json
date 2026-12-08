@@ -1,7 +1,7 @@
 {
- "version": "1.47.0",
- "notes": "Arrivages et réserve : écran plus simple et plus aéré, beaucoup plus rapide",
- "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.47.0.zip",
- "sha256": "b048b12103a92c0ea6230294f01790282bca73f8485f163a0e5ede014bda7d7d",
- "taille": 486828
+ "version": "1.48.0",
+ "notes": "Arrivages : rayons séparés (téléphonie, informatique, TV, son…) et bouton « Voir sur le site »",
+ "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.48.0.zip",
+ "sha256": "9573bb45c5c13c51ad6700f6369e896c0130ece5641aad178880faa510fc5ab8",
+ "taille": 487115
 }
