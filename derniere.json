@@ -1,7 +1,7 @@
 {
- "version": "1.50.0",
+ "version": "1.50.1",
  "notes": "Internet : passe aussi par les réglages de Windows (réseau du magasin) + bouton « Tester la connexion » dans les Réglages",
- "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.50.0.zip",
- "sha256": "df97e44c88c1bd8eb38c56668c2a4f4130a975e2a8c081defdeeb010ed6a9fb6",
- "taille": 492840
+ "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.50.1.zip",
+ "sha256": "de426a571e8ba9612598e50d54db79a0d0205a60a60b2e6a4bda43a7831391de",
+ "taille": 494493
 }
