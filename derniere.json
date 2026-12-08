@@ -1,7 +1,7 @@
 {
- "version": "1.44.1",
- "notes": "Arrivages : correction de l'erreur pendant la mise à jour des arrivages",
- "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.44.1.zip",
- "sha256": "98dc43de0a384e0b52dc161935a257105f69b2f2ab998bd1d3cd43a2b6893065",
- "taille": 482342
+ "version": "1.45.0",
+ "notes": "Arrivages : code-barres sur les affiches, bandeau collé en haut, choix du format en dessins",
+ "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.45.0.zip",
+ "sha256": "1bc2fd9e3a19083584cf221327c1d657b59b5d58ea1fa4eb480ba72e22ad100d",
+ "taille": 483125
 }
