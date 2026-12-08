@@ -1,7 +1,7 @@
 {
- "version": "1.51.2",
- "notes": "Test de la mise à jour obligatoire : sous « Que veux-tu faire ? », il est maintenant écrit « Clique sur une carte pour commencer. »",
- "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.51.2.zip",
- "sha256": "33b047d8e87e8650c88657fda8ec18d90347cb0d48825fa8c5fd4632f3088c01",
- "taille": 495296
+ "version": "1.52.0",
+ "notes": "Nouveau logo partout : sur DepotPrint.exe, dans la barre des tâches et sur la fenêtre.",
+ "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.52.0.zip",
+ "sha256": "fb5b0b8870a35a877b2d4ba20b6e0b7c046b62dcdc516b64c7adf037d731fdc6",
+ "taille": 732556
 }
