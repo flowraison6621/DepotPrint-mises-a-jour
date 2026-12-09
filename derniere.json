@@ -1,7 +1,7 @@
 {
- "version": "1.52.2",
- "notes": "Arrivages et réserve : l'aperçu défile à la molette et montre tout de suite le produit qu'on vient d'ajouter.",
- "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.52.2.zip",
- "sha256": "c23908dcaa6415a29299979fbc2973b7aea4cc7124cf0ee0cfe20ab54217da6d",
- "taille": 596681
+ "version": "1.53.0",
+ "notes": "Arrivages et réserve : plusieurs produits sur une même affiche (bouton 🔗, par ex. plusieurs coloris), et les arrivages se mettent à jour tout seuls.",
+ "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.53.0.zip",
+ "sha256": "e670a25b1c35cc75730b4dd72f7999ecaf66e0c053b4fd0e0404cceb4561e7b7",
+ "taille": 598253
 }
