@@ -1,7 +1,7 @@
 {
- "version": "1.55.3",
- "notes": "ODR : aperçu en grand de l'étiquette ajoutée, avec la feuille en petit à droite. 4 étiquettes par feuille, ou 2 à la taille exacte, collées dans le coin pour couper le moins possible.",
- "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.55.3.zip",
- "sha256": "bd56f9e6f9946099b7d21477a36f7276c5fc1d87f0ce088ac31aa6c481921e56",
- "taille": 679681
+ "version": "1.55.4",
+ "notes": "ODR : bouton « Formulaires pour le client » pour imprimer les formulaires de remboursement des offres de la liste.",
+ "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.55.4.zip",
+ "sha256": "a9e991820636efe3483bfacdb384a1083d01ff5c962f3bb26950f62d7ae8de18",
+ "taille": 680838
 }
