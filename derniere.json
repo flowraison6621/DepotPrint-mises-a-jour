@@ -1,7 +1,7 @@
 {
- "version": "1.55.2",
- "notes": "ODR : les catégories du site Electro Dépôt. Les catégories sans produit sont cachées (ODR et Arrivages).",
- "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.55.2.zip",
- "sha256": "37e2a34b31da67357a9e99191d810b9b5f6ad3cbe17b8a9cd1cb3bfb0c813766",
- "taille": 676875
+ "version": "1.55.3",
+ "notes": "ODR : aperçu en grand de l'étiquette ajoutée, avec la feuille en petit à droite. 4 étiquettes par feuille, ou 2 à la taille exacte, collées dans le coin pour couper le moins possible.",
+ "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.55.3.zip",
+ "sha256": "bd56f9e6f9946099b7d21477a36f7276c5fc1d87f0ce088ac31aa6c481921e56",
+ "taille": 679681
 }
