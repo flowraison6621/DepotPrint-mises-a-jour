@@ -1,7 +1,7 @@
 {
- "version": "1.54.1",
- "notes": "Photo manquante retrouvée (site Electro Dépôt, Internet ou tes fichiers). La mise à jour passe aussi sur le réseau du magasin, et ne bloque plus jamais le logiciel.",
- "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.54.1.zip",
- "sha256": "1a023b4c36d40c4a09c0c51c4a342ab14ed82b39d85d2e7d33aac3e4f328e7c9",
- "taille": 605474
+ "version": "1.55.0",
+ "notes": "Nouveau : ODR. Les offres de remboursement du site et leurs étiquettes de rayon, avec le prix après remboursement de la marque et le QR code du bulletin.",
+ "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.55.0.zip",
+ "sha256": "7778328a2c8b755d055f8335dcb7199b6321d20dcaa10736c48556ffd1222b9f",
+ "taille": 675019
 }
