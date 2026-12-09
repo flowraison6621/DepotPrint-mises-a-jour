@@ -1,7 +1,7 @@
 {
- "version": "1.55.8",
- "notes": "ODR : pointillés de découpe et petits ciseaux sur les feuilles.",
- "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.55.8.zip",
- "sha256": "69b4e5c6f80089dcfa12f5093f495684ab91c67c5f1cab4232c7c926e1af55e8",
- "taille": 681848
+ "version": "1.56.0",
+ "notes": "ODR : rappel des étiquettes à enlever du rayon (offre terminée), avec une liste à imprimer par rayon : brun, blanc, gris.",
+ "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.56.0.zip",
+ "sha256": "395296aba13684b88014a60732852438b89e4f6910fa6db78cfa4c946d520c0a",
+ "taille": 685333
 }
