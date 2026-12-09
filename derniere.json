@@ -1,7 +1,7 @@
 {
- "version": "1.55.4",
- "notes": "ODR : bouton « Formulaires pour le client » pour imprimer les formulaires de remboursement des offres de la liste.",
- "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.55.4.zip",
- "sha256": "a9e991820636efe3483bfacdb384a1083d01ff5c962f3bb26950f62d7ae8de18",
- "taille": 680838
+ "version": "1.55.5",
+ "notes": "La fenêtre tient de nouveau dans l'écran. ODR : les montants « 30 € remboursés » sont bien lus.",
+ "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.55.5.zip",
+ "sha256": "91e2b6c50882c9d038b5a55e8778361b76a37c1d52c35452352f659085e19cf8",
+ "taille": 681178
 }
