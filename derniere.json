@@ -1,7 +1,7 @@
 {
- "version": "1.55.1",
- "notes": "ODR et Arrivages : un grand bandeau montre la lecture du site pendant qu'elle avance.",
- "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.55.1.zip",
- "sha256": "47b9ef7b67085cc81d7a8e0d43ddd492b5f7a15e1ac794ca4ffea7214996a028",
- "taille": 676039
+ "version": "1.55.2",
+ "notes": "ODR : les catégories du site Electro Dépôt. Les catégories sans produit sont cachées (ODR et Arrivages).",
+ "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.55.2.zip",
+ "sha256": "37e2a34b31da67357a9e99191d810b9b5f6ad3cbe17b8a9cd1cb3bfb0c813766",
+ "taille": 676875
 }
