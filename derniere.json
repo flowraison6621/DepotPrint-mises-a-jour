@@ -1,7 +1,7 @@
 {
- "version": "1.52.1",
- "notes": "Arrivages et réserve : l'aperçu défile à la molette et montre tout de suite le produit qu'on vient d'ajouter. Nouveau logo sur DepotPrint.exe.",
- "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.52.1.zip",
- "sha256": "049171d80459d6e8e55624ebf11d069e284b274d66235e96b94ba49738678358",
- "taille": 733048
+ "version": "1.52.2",
+ "notes": "Arrivages et réserve : l'aperçu défile à la molette et montre tout de suite le produit qu'on vient d'ajouter.",
+ "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.52.2.zip",
+ "sha256": "c23908dcaa6415a29299979fbc2973b7aea4cc7124cf0ee0cfe20ab54217da6d",
+ "taille": 596681
 }
