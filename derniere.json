@@ -1,7 +1,7 @@
 {
- "version": "1.55.5",
- "notes": "La fenêtre tient de nouveau dans l'écran. ODR : les montants « 30 € remboursés » sont bien lus.",
- "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.55.5.zip",
- "sha256": "91e2b6c50882c9d038b5a55e8778361b76a37c1d52c35452352f659085e19cf8",
- "taille": 681178
+ "version": "1.55.6",
+ "notes": "ODR : les offres sont rangées dans les catégories du site (Gros électroménager, TV image son, Smartphone…).",
+ "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.55.6.zip",
+ "sha256": "0903ae9b87b84521c28aff5110610ba02bcf85845f8f783cb14654bff62d5af3",
+ "taille": 681382
 }
