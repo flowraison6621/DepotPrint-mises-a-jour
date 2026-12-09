@@ -55,6 +55,7 @@ h2 { font-size: 20px; margin: 28px 0 0; }
 .p-BAISSE { background: #E3F4E8; color: var(--vert); } .p-HAUSSE { background: #FDE8E8; color: var(--rouge); }
 .p-NOUVEAU { background: #E3EFFC; color: var(--bleu); } .p-STATUT { background: #ECECEC; color: #4A4A4A; }
 .pastille.st { margin-left: 6px; font-weight: 800; letter-spacing: .5px; }
+.st-chg { display: inline-flex; align-items: center; white-space: nowrap; } .st-chg .pastille.st + .st-fl + .pastille.st { margin-left: 0; } .st-fl { margin: 0 3px 0 4px; color: #888; font-weight: 700; }
 .st-AC { background: #E3F4E8; color: #1E7B3A; } .st-FA { background: #FFF0DC; color: #B35C00; } .st-NN { background: #FDE3E3; color: #C62828; } .st-x { background: #ECECEC; color: #4A4A4A; }
 .feuille-liste { display: flex; align-items: center; gap: 8px; }
 .feuille-liste .txt { flex: 1; min-width: 0; }
@@ -82,7 +83,8 @@ h2 { font-size: 20px; margin: 28px 0 0; }
 .apercu .rang { display: flex; align-items: center; gap: 8px; padding: 6px 0; border-bottom: 1px solid #eee; font-size: 11px; }
 .apercu .rang .n { flex: 1; font-weight: 700; min-width: 0; }
 .apercu .rang svg { width: 92px; height: 26px; flex: none; }
-.apercu .rang .p { width: 58px; text-align: right; font-weight: 800; }
+.apercu .rang .p { min-width: 58px; text-align: right; font-weight: 800; }
+.apercu .p-st { margin-top: 3px; font-size: 10px; white-space: nowrap; } .apercu .p-st .pastille.st { margin-left: 0; padding: 1px 5px; }
 .apercu .plus { font-size: 12px; color: var(--gris); padding-top: 8px; text-align: center; }
 /* scanner */
 .selecteur { display: flex; align-items: center; gap: 10px; margin-top: 10px; }
