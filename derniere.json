@@ -1,7 +1,7 @@
 {
- "version": "1.55.0",
- "notes": "Nouveau : ODR. Les offres de remboursement du site et leurs étiquettes de rayon, avec le prix après remboursement de la marque et le QR code du bulletin.",
- "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.55.0.zip",
- "sha256": "7778328a2c8b755d055f8335dcb7199b6321d20dcaa10736c48556ffd1222b9f",
- "taille": 675019
+ "version": "1.55.1",
+ "notes": "ODR et Arrivages : un grand bandeau montre la lecture du site pendant qu'elle avance.",
+ "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.55.1.zip",
+ "sha256": "47b9ef7b67085cc81d7a8e0d43ddd492b5f7a15e1ac794ca4ffea7214996a028",
+ "taille": 676039
 }
