@@ -1,7 +1,7 @@
 {
- "version": "1.54.0",
- "notes": "Arrivages et réserve : quand un produit n'a pas de photo, Dépôt Print la retélécharge tout seul. Sinon, le bouton « Trouver une photo » propose des images d'Internet ou de tes fichiers.",
- "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.54.0.zip",
- "sha256": "66125c6c193df509e1e218b762f97f2a49aa89f9600affca006a6384fb2a1604",
- "taille": 605120
+ "version": "1.54.1",
+ "notes": "Photo manquante retrouvée (site Electro Dépôt, Internet ou tes fichiers). La mise à jour passe aussi sur le réseau du magasin, et ne bloque plus jamais le logiciel.",
+ "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.54.1.zip",
+ "sha256": "1a023b4c36d40c4a09c0c51c4a342ab14ed82b39d85d2e7d33aac3e4f328e7c9",
+ "taille": 605474
 }
