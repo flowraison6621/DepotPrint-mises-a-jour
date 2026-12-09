@@ -1,7 +1,7 @@
 {
- "version": "1.53.2",
- "notes": "Arrivages et réserve : l'icône à gauche de chaque produit à imprimer s'affiche en entier.",
- "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.53.2.zip",
- "sha256": "f8747acbf05ce2ce079c95f80b0886cebd69145fffa31157e1dff1ef748314c4",
- "taille": 599534
+ "version": "1.54.0",
+ "notes": "Arrivages et réserve : quand un produit n'a pas de photo, Dépôt Print la retélécharge tout seul. Sinon, le bouton « Trouver une photo » propose des images d'Internet ou de tes fichiers.",
+ "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.54.0.zip",
+ "sha256": "66125c6c193df509e1e218b762f97f2a49aa89f9600affca006a6384fb2a1604",
+ "taille": 605120
 }
