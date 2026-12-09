@@ -1,0 +1,54 @@
+name: Version complete (portable)
+on:
+  push:
+    branches: [construction]
+permissions:
+  contents: write
+jobs:
+  portable:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12.8"
+      - name: Assembler le dossier "Depot Print"
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = "Stop"
+          $d = "out\Depot Print"
+          New-Item -ItemType Directory -Force $d | Out-Null
+          Invoke-WebRequest https://www.python.org/ftp/python/3.12.8/python-3.12.8-embed-amd64.zip -OutFile py.zip
+          Expand-Archive py.zip "$d\python"
+          python -m pip install --upgrade pip
+          python -m pip install --only-binary=:all: --target "$d\python\Lib\site-packages" "PySide6-Essentials>=6.7" "pymupdf>=1.24" "Pillow>=12.0" "requests>=2.31" certifi
+          $pth = Get-ChildItem "$d\python\python312._pth"
+          Set-Content $pth "python312.zip`r`n.`r`nLib\site-packages`r`n..`r`nimport site"
+          Copy-Item -Recurse src\* $d
+          Get-ChildItem $d -Recurse -Directory -Filter __pycache__ | Remove-Item -Recurse -Force
+      - name: Vérifier que le logiciel démarre
+        shell: pwsh
+        run: |
+          $env:QT_QPA_PLATFORM = "offscreen"
+          $env:DEPOTPRINT_DONNEES = "$PWD\essai_donnees"
+          Push-Location "out\Depot Print"
+          .\python\python.exe -E -s -c "import sys; sys.path.insert(0,'.'); import moteur, fitz, requests, PIL; from PySide6.QtWidgets import QApplication; a=QApplication([]); from moteur.gui.fenetre import FenetrePrincipale; f=FenetrePrincipale(); print('OK', moteur.APP_VERSION)"
+          if ($LASTEXITCODE -ne 0) { throw "le logiciel ne démarre pas" }
+          Pop-Location
+      - name: Zipper et ranger dans la branche "portable"
+        shell: pwsh
+        run: |
+          $v = (Select-String -Path "out\Depot Print\moteur\__init__.py" -Pattern 'APP_VERSION = "(.+)"').Matches[0].Groups[1].Value
+          Compress-Archive -Path "out\Depot Print" -DestinationPath "DepotPrint_complet_$v.zip" -CompressionLevel Optimal
+          New-Item -ItemType Directory parts | Out-Null
+          $f = [IO.File]::OpenRead("$PWD\DepotPrint_complet_$v.zip"); $buf = New-Object byte[] (45MB); $i = 0
+          while (($n = $f.Read($buf, 0, $buf.Length)) -gt 0) { [IO.File]::WriteAllBytes("$PWD\parts\part$i", $buf[0..($n-1)]); $i++ }
+          $f.Close()
+          (Get-FileHash "DepotPrint_complet_$v.zip" -Algorithm SHA256).Hash | Set-Content parts\sha256.txt
+          "DepotPrint_complet_$v.zip" | Set-Content parts\nom.txt
+          git config user.name "flowraison6621"; git config user.email "flowraison6621@users.noreply.github.com"
+          git checkout --orphan portable
+          git rm -rf --cached . | Out-Null
+          git add parts
+          git commit -m "Version complète $v"
+          git push -f origin portable

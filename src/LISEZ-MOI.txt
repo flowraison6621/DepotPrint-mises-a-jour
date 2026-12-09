@@ -1,0 +1,8 @@
+DÉPÔT PRINT
+===========
+
+Pour démarrer : double-clique sur DepotPrint.exe.
+Rien à installer : tout est dans ce dossier.
+
+Garde le dossier entier ensemble (python, moteur, assets…).
+Les mises à jour s'installent toutes seules à l'ouverture.
