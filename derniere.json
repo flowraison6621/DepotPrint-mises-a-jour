@@ -1,7 +1,7 @@
 {
- "version": "1.53.1",
- "notes": "Arrivages et réserve : l'onglet Catalogue cherche directement sur le site Electro Dépôt (plus besoin du catalogue hors ligne), sans les produits en arrivage.",
- "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.53.1.zip",
- "sha256": "f221a01804c8263d1528900a611d59b3dcdcfecabbad5c278d1f426e2c49ab0e",
+ "version": "1.53.2",
+ "notes": "Arrivages et réserve : l'icône à gauche de chaque produit à imprimer s'affiche en entier.",
+ "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.53.2.zip",
+ "sha256": "f8747acbf05ce2ce079c95f80b0886cebd69145fffa31157e1dff1ef748314c4",
  "taille": 599534
 }
