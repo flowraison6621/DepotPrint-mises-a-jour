@@ -1,7 +1,7 @@
 {
- "version": "1.56.1",
- "notes": "Réseau du magasin : les pages du site arrivent en entier (ODR).",
- "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.56.1.zip",
- "sha256": "bffef560134968f62451b5e6313300776d30f477de20630a9d6dab3596fadb04",
- "taille": 685936
+ "version": "1.56.2",
+ "notes": "ODR : un code-barres à scanner à côté de chaque offre, et une liste par rayon pour vérifier le stock.",
+ "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.56.2.zip",
+ "sha256": "09f6499dbf05be55d67a003ceac0109e6527cf053f2e1fb9ad3815c30640938d",
+ "taille": 687267
 }
