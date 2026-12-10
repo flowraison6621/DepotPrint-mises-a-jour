@@ -1,7 +1,7 @@
 {
- "version": "1.56.0",
- "notes": "ODR : rappel des étiquettes à enlever du rayon (offre terminée), avec une liste à imprimer par rayon : brun, blanc, gris.",
- "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.56.0.zip",
- "sha256": "395296aba13684b88014a60732852438b89e4f6910fa6db78cfa4c946d520c0a",
- "taille": 685333
+ "version": "1.56.1",
+ "notes": "Réseau du magasin : les pages du site arrivent en entier (ODR).",
+ "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.56.1.zip",
+ "sha256": "bffef560134968f62451b5e6313300776d30f477de20630a9d6dab3596fadb04",
+ "taille": 685936
 }
