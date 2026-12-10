@@ -1,7 +1,7 @@
 {
- "version": "1.56.2",
- "notes": "ODR : un code-barres à scanner à côté de chaque offre, et une liste par rayon pour vérifier le stock.",
- "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.56.2.zip",
- "sha256": "09f6499dbf05be55d67a003ceac0109e6527cf053f2e1fb9ad3815c30640938d",
- "taille": 687267
+ "version": "1.56.3",
+ "notes": "ODR : dans la liste, le montant remboursé en rouge et la date de fin en bleu.",
+ "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.56.3.zip",
+ "sha256": "912025222bbed87c60eeae72e80471eff2e310376340c339f755c483e0573992",
+ "taille": 687650
 }
