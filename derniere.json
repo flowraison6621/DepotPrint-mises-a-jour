@@ -1,7 +1,7 @@
 {
- "version": "1.56.3",
- "notes": "ODR : dans la liste, le montant remboursé en rouge et la date de fin en bleu.",
- "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.56.3.zip",
- "sha256": "912025222bbed87c60eeae72e80471eff2e310376340c339f755c483e0573992",
- "taille": 687650
+ "version": "1.56.4",
+ "notes": "ODR : bouton « Tout ajouter » pour mettre d'un coup toutes les offres affichées dans « À imprimer ».",
+ "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.56.4.zip",
+ "sha256": "4971e0e15e66363c23a27d8ea2c9c99e03ab8d69a6ef8ab737ad353dc0ec68bd",
+ "taille": 687959
 }
