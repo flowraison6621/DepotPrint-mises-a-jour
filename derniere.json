@@ -1,7 +1,7 @@
 {
- "version": "1.57.0",
- "notes": "Mode en ligne : la recherche cherche aussi sur le site dans les étiquettes produits, les étiquettes énergie et le relevé des quantités.",
- "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.57.0.zip",
- "sha256": "d33d017fa537648d6607ef6bf81cbb5f9654f57fd2676132002b42dc2b13c685",
- "taille": 690702
+ "version": "1.57.1",
+ "notes": "Arrivages et réserve : 3 ou 4 affiches par feuille A4, feuille debout ou couchée.",
+ "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.57.1.zip",
+ "sha256": "0df0deb463136642e5f0ffa4ca783f3cec641d925b5d683e4ee6be94d0949d1a",
+ "taille": 691249
 }
