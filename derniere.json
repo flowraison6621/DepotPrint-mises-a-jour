@@ -1,7 +1,7 @@
 {
- "version": "1.57.1",
- "notes": "Arrivages et réserve : 3 ou 4 affiches par feuille A4, feuille debout ou couchée.",
- "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.57.1.zip",
- "sha256": "0df0deb463136642e5f0ffa4ca783f3cec641d925b5d683e4ee6be94d0949d1a",
- "taille": 691249
+ "version": "1.57.2",
+ "notes": "Arrivages : les micro-ondes, l'encastrable et les aspirateurs sont rangés dans le bon rayon.",
+ "url": "https://raw.githubusercontent.com/flowraison6621/DepotPrint-mises-a-jour/main/DepotPrint_1.57.2.zip",
+ "sha256": "fcbf8cb200756ddf5857b6ac20b9e0c8cbc946c9623a96c7e5eaeffabbab6f4f",
+ "taille": 691442
 }
